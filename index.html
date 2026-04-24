@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;800;900&amp;family=Work+Sans:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#121414",
+                    "on-error-container": "#ffdad6",
+                    "surface-container-high": "#282a2b",
+                    "secondary-fixed": "#ffe088",
+                    "surface-container-lowest": "#0c0f0f",
+                    "on-tertiary": "#4d2600",
+                    "on-primary": "#313030",
+                    "background": "#121414",
+                    "tertiary-fixed-dim": "#ffb77d",
+                    "on-secondary-container": "#342800",
+                    "surface-dim": "#121414",
+                    "surface-bright": "#38393a",
+                    "surface-container-low": "#1a1c1c",
+                    "error": "#ffb4ab",
+                    "on-background": "#e2e2e2",
+                    "primary-fixed": "#e5e2e1",
+                    "error-container": "#93000a",
+                    "primary-container": "#121212",
+                    "inverse-primary": "#5f5e5e",
+                    "on-secondary-fixed": "#241a00",
+                    "inverse-surface": "#e2e2e2",
+                    "secondary-fixed-dim": "#e9c349",
+                    "secondary-container": "#af8d11",
+                    "outline-variant": "#444748",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary": "#c8c6c5",
+                    "secondary": "#e9c349",
+                    "on-secondary": "#3c2f00",
+                    "on-tertiary-fixed-variant": "#6e3900",
+                    "surface-variant": "#333535",
+                    "on-tertiary-container": "#be6700",
+                    "surface-container-highest": "#333535",
+                    "inverse-on-surface": "#2f3131",
+                    "on-surface": "#e2e2e2",
+                    "outline": "#8e9192",
+                    "on-tertiary-fixed": "#2f1500",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-primary-fixed": "#1c1b1b",
+                    "tertiary-fixed": "#ffdcc3",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-primary-container": "#7e7d7d",
+                    "tertiary": "#ffb77d",
+                    "on-error": "#690005",
+                    "surface-tint": "#c8c6c5",
+                    "tertiary-container": "#210d00",
+                    "on-surface-variant": "#c4c7c7",
+                    "surface-container": "#1e2020"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "xs": "4px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "base": "8px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Work Sans"],
+                    "h3": ["Epilogue"],
+                    "button": ["Epilogue"],
+                    "label-caps": ["Epilogue"],
+                    "body-md": ["Work Sans"],
+                    "h1": ["Epilogue"],
+                    "h2": ["Epilogue"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h3": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h1": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "h2": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary selection:text-on-secondary">
+<!-- Header / TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-neutral-950/95 backdrop-blur-sm border-b border-neutral-800">
+<nav class="flex justify-between items-center w-full px-6 py-5 md:px-12">
+<div class="text-2xl font-black tracking-widest text-yellow-500 font-epilogue uppercase">URBAN GROOM</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-yellow-500 border-b-2 border-yellow-500 pb-1 font-epilogue font-bold tracking-tighter uppercase text-sm" href="#">Services</a>
+<a class="text-neutral-400 font-medium hover:text-yellow-400 transition-colors duration-300 font-epilogue tracking-tighter uppercase text-sm" href="#">Gallery</a>
+<a class="text-neutral-400 font-medium hover:text-yellow-400 transition-colors duration-300 font-epilogue tracking-tighter uppercase text-sm" href="#">Barbers</a>
+<a class="text-neutral-400 font-medium hover:text-yellow-400 transition-colors duration-300 font-epilogue tracking-tighter uppercase text-sm" href="#">Hours</a>
+</div>
+<button class="bg-secondary text-on-secondary font-button text-button px-6 py-3 tracking-widest hover:brightness-110 active:scale-95 transition-all">BOOK NOW</button>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 grayscale" data-alt="Cinematic close-up of a stylish black man receiving a precise beard trim in a dark, luxury barber shop environment with golden highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-Tkw0w1bzUHEfuGmGD6AEprhsB4yaMWo6nBDcnKToXr3z5qSKt3cXs4feF6k0QOgj63-56jrpAqsyoT0CKTvbAw6S2bLo3FYe9ukewy9p6fgeC3BSU0ZtaIy6kZht3-U4Rbk13YDI_FMFPWLYVukSTK6-c-whcIWh5hevdHxDU8SQPafQFQaSNEA4jHFrpDC4HP-rg2Lg5rbT54rHSiFPhtMCSz2Ga5O9F2-ga8KnsZ5XIR347dGG9Zg88QaUDnG0eT7mmNSF7oI"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface/20 via-surface/60 to-surface"></div>
+</div>
+<div class="relative z-10 text-center max-w-4xl px-gutter">
+<span class="font-label-caps text-label-caps text-secondary mb-6 block tracking-[0.4em]">ESTABLISHED IN THE GAMBIA</span>
+<h1 class="font-h1 text-[64px] md:text-[80px] leading-none mb-8 text-white uppercase italic">Elevate Your Grooming</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Experience the pinnacle of precision and luxury. Our master barbers blend traditional craft with modern urban aesthetics for the sophisticated Gambian professional.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-5 font-button text-button uppercase tracking-widest border border-secondary hover:bg-transparent hover:text-secondary transition-all">View Menu</button>
+<button class="bg-transparent text-white px-10 py-5 font-button text-button uppercase tracking-widest border border-white hover:bg-white hover:text-surface transition-all">Our Story</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+<span class="font-label-caps text-xs text-neutral-500 uppercase tracking-widest">Scroll to explore</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-secondary to-transparent"></div>
+</div>
+</section>
+<!-- Loyalty Banner -->
+<div class="bg-secondary py-4 w-full overflow-hidden">
+<div class="flex whitespace-nowrap animate-pulse">
+<p class="font-label-caps text-on-secondary text-sm mx-8 uppercase">JOIN THE ELITE CIRCLE — GET 20% OFF YOUR 5TH VISIT</p>
+<p class="font-label-caps text-on-secondary text-sm mx-8 uppercase">JOIN THE ELITE CIRCLE — GET 20% OFF YOUR 5TH VISIT</p>
+<p class="font-label-caps text-on-secondary text-sm mx-8 uppercase">JOIN THE ELITE CIRCLE — GET 20% OFF YOUR 5TH VISIT</p>
+<p class="font-label-caps text-on-secondary text-sm mx-8 uppercase">JOIN THE ELITE CIRCLE — GET 20% OFF YOUR 5TH VISIT</p>
+</div>
+</div>
+<!-- Services Section -->
+<section class="py-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<span class="font-label-caps text-secondary text-label-caps tracking-widest uppercase mb-2 block">Our Expertise</span>
+<h2 class="font-h2 text-h2 uppercase">Refined Services</h2>
+</div>
+<div class="h-[2px] flex-grow bg-neutral-900 mx-12 hidden md:block mb-4"></div>
+<p class="font-body-md text-on-surface-variant max-w-xs text-right">Tailored grooming solutions designed for the modern black man's unique hair texture and style needs.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Service 1 -->
+<div class="group border border-neutral-800 p-8 hover:border-secondary transition-all duration-500 bg-surface-container-low">
+<div class="flex justify-between items-start mb-12">
+<span class="font-h1 text-4xl text-neutral-800 group-hover:text-secondary/20 transition-colors">01</span>
+<span class="text-secondary font-h3">$35.00</span>
+</div>
+<h3 class="font-h3 text-h3 uppercase mb-4 tracking-tight">The Executive Cut</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Premium fade or taper with hot towel treatment and essential oil scalp massage.</p>
+<img class="w-full h-48 object-cover mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close up of a perfect high fade haircut on a black man with sharp line-up and healthy hair texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbltK_CnRPltuMyeZfhAn8G57ydcV42tR_j88QwwSaPPbINeH-xnyk90Exqt6zJpbfes1ZFZ4gIRCKqL7NkgYBWnmTSfkIj1dN5VIP1R1jUa1eNEBmRTJffvVCE54PWAHuzX3ZNHD7dY5SHkv-ntpVMkC_JC6ZRM-dY2fARiSM6e6bM4_HCzLBgNKg59av4M0W-TEKSW-4Pk0o-rZqB2GiqEQHsFb42tRSCjgeEkYoES5ITcYNA4EA39fHKNP6gGpz8BmnY9vMbzc"/>
+<a class="font-button text-button text-secondary uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Book Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Service 2 -->
+<div class="group border border-neutral-800 p-8 hover:border-secondary transition-all duration-500 bg-surface-container-low">
+<div class="flex justify-between items-start mb-12">
+<span class="font-h1 text-4xl text-neutral-800 group-hover:text-secondary/20 transition-colors">02</span>
+<span class="text-secondary font-h3">$25.00</span>
+</div>
+<h3 class="font-h3 text-h3 uppercase mb-4 tracking-tight">Beard Sculpting</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Precision beard shaping, line-up, and conditioning with organic oils for maximum luster.</p>
+<img class="w-full h-48 object-cover mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional barber detailing a thick black beard with a straight razor for a clean sharp finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoBs_D9DbTs4B4IncczlQSqJfWf9AHAsu6JVfB9GnZupcJ26YZldd6GCYb4iEJLgmFWDNgSz-8ORlKvegx_AgknSBor7oFyPLFYe8mWHoyto6R3LtNK7__aB4DDzPaYfNbGZD81_oYoPZAGuyBbIoCA6xbsIHJciYhlWmwnXsGtV6SNeOVPS5ZtDUbCeuqXw4l1hiwykpQfFyXkciuQaD3VnPsRdXlfDoPAb-g8us126DzATyR6i3JUvzE1sQ2MNalq_ZqVVh4hOM"/>
+<a class="font-button text-button text-secondary uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Book Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Service 3 -->
+<div class="group border border-neutral-800 p-8 hover:border-secondary transition-all duration-500 bg-surface-container-low">
+<div class="flex justify-between items-start mb-12">
+<span class="font-h1 text-4xl text-neutral-800 group-hover:text-secondary/20 transition-colors">03</span>
+<span class="text-secondary font-h3">$50.00</span>
+</div>
+<h3 class="font-h3 text-h3 uppercase mb-4 tracking-tight">The Royal Treatment</h3>
+<p class="font-body-md text-on-surface-variant mb-8">Our signature full service: Haircut, beard grooming, facial, and luxury wash.</p>
+<img class="w-full h-48 object-cover mb-6 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Relaxing spa-like barber experience with hot towel service on a black client in a premium salon setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ90jBK1KwaNvC5Ud-m5kGCzmtVR5z-htQo4HiPIfyFNajJVoGS184ZJLO2KYksluHoS4Ov84XxTerwvlDqikKJKWJytp3fmwAkZqcKLC93b_plFcfNTZZmGNbW_EDBCi40fSFm_EVeUfA6kDxbgGsmfTItNczRqj4ilj2kTXziyfs1GCxdYnvkLUG7jHZ85q1iHuAXWqIa_XHIulRybfyE9ktTTG4Y0CnH-9bpcs9aH5gWQsz75WwByH2fqcrB17Xf2D2icwMsSE"/>
+<a class="font-button text-button text-secondary uppercase tracking-widest flex items-center gap-2 group-hover:translate-x-2 transition-transform" href="#">Book Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Gallery -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-gutter mb-16 text-center">
+<h2 class="font-h2 text-h2 uppercase mb-4">The Signature Looks</h2>
+<div class="w-24 h-1 bg-secondary mx-auto"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+<div class="aspect-[3/4] relative group overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Portrait of a black man with a crisp skin fade and perfectly groomed short beard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA53L2BmL9z1P0PUfI-au2263e720w_vwLgk3tZGRx9YBQQT3dr1dVxnJedh4LNMJ9HqLiq9Y-5ciVMN9lRXtelVfzjJ3lRpg_qVGimjGBwFurgJ999LXSlFoDIod6FnpHz-he6ziN40VDM8C25Do3byEdywIlzkLh_R5WES6CJ0fnSeJstytbkDekcFttANPgAzmDr6YNIAAWyp1s5n7BO3f0J7UncoZq5D5X0qO5J1lCiO1YqvTp-YiXH4gO1SrULYS1H8e0379A"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label-caps text-white border border-white px-4 py-2">View Style</span>
+</div>
+</div>
+<div class="aspect-[3/4] relative group overflow-hidden md:mt-12">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Black male model showcasing a stylish wave pattern haircut with sharp temple fade" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWyB5U55SLY3qRnzYDTRP64XDoUwkwubXqN66BKWbxnOF99jgFvjkylH1NLzcXdxmeZNVXmrfH_HXz8NX0tGba6Li7atkvC7wle68NsoHQEibrgeFYFwb8fQ62P5mogV_OKQpPheapkQo1D6TSo43FrML4QHmDsVqYXkeB6aHEIZrZK1qNLUezFzvkIt4Gd3YRQr2H2T5EjZkONXe68IE6xjkKC49EVjUOrI8F0vCTjv1lMivDjz-Nw5O2QKd7jNQCt8G_0cjmVJw"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label-caps text-white border border-white px-4 py-2">View Style</span>
+</div>
+</div>
+<div class="aspect-[3/4] relative group overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A stylish black woman with a precision-cut short buzz style with artistic platinum blonde accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCyJD9tewMYt9PJIg3HUx4gB6WXQKaooyzMx4Y_X2Cuo4udJfM3unXrPRIBntypEXEoaQGN-6WTYTX97xW7LbfhJwC-ihRfCvb4wIoOynW-_3x8_1eD_zEZo7CBxg_N6K8Ti8K_hHDvqkSAmI_oMBqNoqDzMwP2CRCmkrIMfcIM1R2pthk7_RXfBiybX6AslIlZxzXsE4FdYgXa3hiHO5xnSkpn16iwYs6TlbecMpK3bo4ie3Bb007n7fsjz8LWxIkyAvK4qvNaZ8Y"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label-caps text-white border border-white px-4 py-2">View Style</span>
+</div>
+</div>
+<div class="aspect-[3/4] relative group overflow-hidden md:mt-12">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Elegant portrait of a black man with well-maintained locs and clean tapered edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_1-VDFQ5kis0dgrd-o7es_er-I22s4RZyR6LBi8NkR2q_t12KJHOoK2uIx6s-0PEuFOiojIdpGai2giIgNKLJI8NHZ_yAL5FV0t_tRw7BcY-H1Jy4vtrtoZTF2zOoccxWH4a9BVNNUkZAPwZbobmdb_eRhYv7QMDj9fBz0jXqWWZ_5F-ug_SVwwvjFPXtEqkq7MzvpxNsMHU0TIeu2Z9xsmKpeiEyoCrt5aLrGka5DQepzyJfx_-YWG1asiduI2gsseCIFs0ftbg"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="font-label-caps text-white border border-white px-4 py-2">View Style</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Master Barbers -->
+<section class="py-xl bg-surface">
+<div class="max-w-7xl mx-auto px-gutter">
+<h2 class="font-h2 text-h2 uppercase mb-16 text-center">The Artisans</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center group">
+<div class="relative w-64 h-64 mx-auto mb-8 rounded-full overflow-hidden border-2 border-neutral-800 group-hover:border-secondary transition-colors p-2">
+<img class="w-full h-full object-cover rounded-full grayscale" data-alt="Professional portrait of a confident black master barber with tattoos in a clean black apron" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFcxCRg4z686PIT7p3pK73HdMSi3tauFTT80dlsm3z4H1bk9px_gESbo6p3HfrZvkqevxE8tv1Qr_vuP1h9CWOzjT-nvLU_qy3Q2p-FbkCOHoe5WVkXxYGS8dQwafDtVltm9_9oFDX-aec74HbJj_JuLrCaAJ98jyELikbJ0_kVqHGbaHIWBIDR6VG8WB1Xe9xt6mw2OrEXzZEIVuBn8qjsUqjvUOFN3LAm7h8PAhhwiVxieh3VM6CQDd2VJFTAspu66AUt0IEhHc"/>
+</div>
+<h3 class="font-h3 text-h3 mb-1">Musa Keita</h3>
+<p class="font-label-caps text-secondary tracking-widest mb-4">MASTER BARBER &amp; FOUNDER</p>
+<p class="font-body-md text-on-surface-variant px-8">15 years of precision craft. Specialist in classic fades and beard reconstruction.</p>
+</div>
+<div class="text-center group">
+<div class="relative w-64 h-64 mx-auto mb-8 rounded-full overflow-hidden border-2 border-neutral-800 group-hover:border-secondary transition-colors p-2">
+<img class="w-full h-full object-cover rounded-full grayscale" data-alt="Portrait of a female black barber smiling with professional tools in a modern hair studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbBPMO3NScVWhWx_USmrUxBx-mEZjFwxyFrbUUDh4r_ige0i3JT24F61Achidh4PQ5u1bRBH92mkgdE2vf0k2bCRBPUeLcQfZcY2XQZad7QKnXQW67-Qd84TrDPXuo6nPG1hJ0QcIR-C82uTameARoNi_K5MkfFz_JtQawa4JcPv6aV-irLZEzItoZPigflm9kfFdxgvXhRyHEMi_AMV498iXNpxk3MbxGQbxNOD9-viazZNYW9DkwlqyChVH7TF2aCWnd3N2lUnE"/>
+</div>
+<h3 class="font-h3 text-h3 mb-1">Fatou Njie</h3>
+<p class="font-label-caps text-secondary tracking-widest mb-4">SENIOR STYLIST</p>
+<p class="font-body-md text-on-surface-variant px-8">Expert in contemporary short styles and artistic hair designs for all genders.</p>
+</div>
+<div class="text-center group">
+<div class="relative w-64 h-64 mx-auto mb-8 rounded-full overflow-hidden border-2 border-neutral-800 group-hover:border-secondary transition-colors p-2">
+<img class="w-full h-full object-cover rounded-full grayscale" data-alt="Portrait of a sophisticated black male barber focusing on his craft in a high-end salon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuADyW3Cqi8OeWPGkjrxUBvKrkwyNxjzWQPiHu2RJTkiuCD4l1BIrKq6asrZKxRif1mWMKd8cKggCimTeMFam-ORZqOqfOV103YzOU0lKDXOd-uaBqZ9TPg5JeRt1xnnq8tz7gb3PeLUr469vUjeHU5yuVnhxEnyRt_TA4Cd6ZAgH8owrneClP-6ON1Zf9lwPHtrrKmd8QfU1xsTNSsc_M5239ufFGkUBmxMlofGJ2qFet0FXQPu0jLCvN4n1YHuNYGsaE2fq-G-NhY"/>
+</div>
+<h3 class="font-h3 text-h3 mb-1">Ibrahim Jallow</h3>
+<p class="font-label-caps text-secondary tracking-widest mb-4">HAIR SPECIALIST</p>
+<p class="font-body-md text-on-surface-variant px-8">Renowned for intricate loc maintenance and luxury scalp treatments.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="py-xl bg-surface-container-low border-y border-neutral-800">
+<div class="max-w-4xl mx-auto px-gutter">
+<div class="bg-surface p-12 border-t-4 border-secondary">
+<div class="text-center mb-12">
+<h2 class="font-h2 text-h2 uppercase mb-4">Secure Your Session</h2>
+<p class="font-body-md text-on-surface-variant">Selected your preferred date and barber below. We recommend booking 48 hours in advance.</p>
+</div>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Your Name</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors" placeholder="Full Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Contact Number</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors" placeholder="+220 ..." type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Select Service</label>
+<select class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors">
+<option>The Executive Cut</option>
+<option>Beard Sculpting</option>
+<option>The Royal Treatment</option>
+<option>Hair Design &amp; Art</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Select Barber</label>
+<select class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors">
+<option>Any Barber</option>
+<option>Musa Keita</option>
+<option>Fatou Njie</option>
+<option>Ibrahim Jallow</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Preferred Date</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-neutral-500 uppercase">Preferred Time</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-neutral-800 focus:border-secondary focus:ring-0 text-white p-3 transition-colors" type="time"/>
+</div>
+</div>
+<div class="pt-8">
+<button class="w-full bg-secondary text-on-secondary py-5 font-button text-button uppercase tracking-[0.2em] hover:brightness-110 active:scale-[0.98] transition-all" type="submit">Request Appointment</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-neutral-950 border-t border-neutral-900">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-16 max-w-7xl mx-auto gap-8">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<div class="text-lg font-black text-yellow-500 font-epilogue uppercase tracking-widest">URBAN GROOM</div>
+<div class="text-neutral-500 font-body-md text-sm text-center md:text-left">
+                    Senegambia Beach Hotel Area, Kololi,<br/>The Gambia
+                </div>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-epilogue text-sm tracking-widest uppercase text-neutral-500 hover:text-white transition-colors" href="#">Privacy Policy</a>
+<a class="font-epilogue text-sm tracking-widest uppercase text-neutral-500 hover:text-white transition-colors" href="#">Terms of Service</a>
+<a class="font-epilogue text-sm tracking-widest uppercase text-neutral-500 hover:text-white transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-6">
+<a class="text-yellow-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">brand_awareness</span>
+</a>
+<a class="text-yellow-500 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div class="w-full py-8 border-t border-neutral-900 text-center">
+<p class="font-epilogue text-sm tracking-widest uppercase text-neutral-500 opacity-60">© 2024 URBAN GROOM GAMBIA. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>
